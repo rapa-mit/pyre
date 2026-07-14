@@ -343,6 +343,11 @@ set_property(TEST tests.pyre.lib.viz.iterators.polarsaw.cleanup PROPERTY
   )
 
 
+# math
+# the constexpr transcendental functions require c++20 for {std::is_constant_evaluated}
+pyre_test_driver_cxx20(tests/pyre.lib/math/transcendental.cc)
+
+
 # compact packings
 if (HAVE_COMPACT_PACKINGS)
 set(definitions "HAVE_COMPACT_PACKINGS")
